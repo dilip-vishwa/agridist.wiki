@@ -31,6 +31,12 @@ The project is about the distibution of agriculture equipment efficiently.
 * document_verified_by - varchar - the person name who verified doc.
 * document_verified_by_org - varchar - the org name who verified doc.
 
+**land**
+* user_id - fk(user)
+* land_size - varchar - in acre/bigha
+* is_it_combined_with_others - bool - if land is combined and equipment will be used for all.
+* combined_land_size - varchar - in acre/bigha
+
 **equipment_category**
 * name - varchar - name of category like tractor
 * description - varchar - description of category
@@ -52,8 +58,8 @@ The project is about the distibution of agriculture equipment efficiently.
 
 
 **log_equipment_issue**
-* user_id - fk(user)
-* equipment_id - fk(equipment)
+* user_id - fk(user) - user who logged issue
+* equipment_id - fk(equipment) - for which equipment issue is logged
 * issue_subject - varchar
 * issue_description - varchar
 * issue_status - int - 1. pending, 2. ongoing, 3. resolved
